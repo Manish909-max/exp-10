@@ -70,3 +70,8 @@ for case, arr in test_cases.items():
     d_comps, d_time = run_test('DQS', deterministic_quicksort, arr)
     r_comps, r_time = run_test('RQS', randomized_quicksort, arr)
     print(f'{case:<16} {d_comps:>12} {d_time:>14.2f} {r_comps:>12} {r_time:>14.2f}')
+
+
+
+
+
